@@ -20,3 +20,4 @@ The following components are required to build a PrExHand exoskeleton:
 |Raspberry PI 3 model B+                |  1       |          |        |
 |SD Card 64 GB                          |  1       |          |        |
 
+Lets continue [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
