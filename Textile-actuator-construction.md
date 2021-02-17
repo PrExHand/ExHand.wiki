@@ -21,6 +21,6 @@ The external actuator is made up of two pockets, one for flexion and the other f
 
 For the flex pocket two layers of fabrics of different materials (elastic and rigid) are necessary. Figure 2 shows the template of the dimensions to cut the stiff fabric. If it is not possible to print the template, simply draw a 19 cm x 5.5 cm rectangle with chalk on the fabric.
 
-![a](https://github.com/PrExHand/ExHand/blob/main/Images/dimen.jpg)
+![a](https://github.com/PrExHand/ExHand/blob/main/Images/dimension.JPG)
 
 
