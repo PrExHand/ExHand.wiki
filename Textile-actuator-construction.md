@@ -30,6 +30,11 @@ The configuration of the sewing machine should allow stitching points every XXX 
 
 PONER IMAGEN
 The initial support seam should be approximately 1 cm to fix the fabrics.Once the two fabrics have been adjusted, folds of 2.5 cm wide are made only in the elastic fabric, located at the top to facilitate this task. For best performance, folds should be sewn individually before proceeding to the next fold. This action is carried out first on one side of the actuator and then on the other until completing the length of the rigid base fabric as shows on figures 3 and 4.
+![a](https://github.com/PrExHand/ExHand/blob/main/Images/sewing1.jpg)
+_Fig. 3 sewing individual actuator folds_
+![a](https://github.com/PrExHand/ExHand/blob/main/Images/sewing2.jpg)
 
+
+_Fig. 4Full stitching of pleats to stiff fabric_
 
 
