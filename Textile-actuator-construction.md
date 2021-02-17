@@ -23,5 +23,9 @@ For the flex pocket two layers of fabrics of different materials (elastic and ri
 
 ![a](https://github.com/PrExHand/ExHand/blob/main/Images/dimension.JPG)
 
+Stretch fabric is 2.5 times longer than stiff fabric and implements the same template but with dimensions of 47.5 cm x 7 cm.
+
+## Sewing with pleat technique:
+The configuration of the sewing machine should allow stitching points every XXX cm. At the beginning and end of sewing, the reverse function should be used to prevent loosening of the thread base points.
 
 
