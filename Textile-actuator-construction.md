@@ -33,6 +33,7 @@ The initial support seam should be approximately 1 cm to fix the fabrics.Once th
 
 <img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing1.jpg" width="700" height="700">
 _Fig. 3 sewing individual actuator folds_
+
 ![a](https://github.com/PrExHand/ExHand/blob/main/Images/sewing2.jpg)
 _Fig. 4Full stitching of pleats to stiff fabric_
 
