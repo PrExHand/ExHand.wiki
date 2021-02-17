@@ -1,5 +1,18 @@
-This type of actuator is classified as a textile actuator and depending on the internal configuration and the type of fabric, different movements will be achieved. These types of textile actuators are generally composed of two elements, an internal balloon constructed of a TPE (Thermoplastic Elastomer) material and a fabric that restricts movements based on the basic concept of soft actuator flexion []. The actuator named Exofinger can assist in the extension and flexion of human fingers based on a configuration of two textile actuators embedded in one.
+The Exofinger actuator is classified as a textile actuator and depending on its internal configuration and the type of fabric, different movements are achieved. It is made up of two main elements, a movement restriction fabric based on the basic concept of flexion of soft actuators and an internal balloon made of a TPE (Thermoplastic Elastomer) material. This actuator has the ability to assist in the extension and flexion of human fingers, based on a configuration of two textile actuators embedded in one.
 
-The figure below shown the configuration of each internal element layer of the actuator to achieve flexion and extension movements.
+Figure 1 shows the configuration of each layer of the actuator to achieve flexion and extension movements.
 
 ![a](https://github.com/PrExHand/ExHand/blob/main/Images/Layer.JPG)
+
+The materials needed to build this actuator are:
+* Sewing machine.
+* Fabric scissors.
+* Paperboard.
+* Baking thread.
+* Baking needles.
+* Rigid cloth ().
+* Elastic fabric (lycra,).
+* Chalk for fabric.
+
+The external actuator is made up of two pockets, one for flexion and the other for extension in textile material. The construction order detailed below must be followed to optimize the material used.
+
