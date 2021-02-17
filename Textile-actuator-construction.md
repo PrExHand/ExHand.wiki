@@ -25,12 +25,11 @@ For the flex pocket two layers of fabrics of different materials (elastic and ri
 
 Stretch fabric is 2.5 times longer than stiff fabric and implements the same template but with dimensions of 47.5 cm x 7 cm.
 
-## Sewing with pleat technique:
+## 2. Sewing with pleat technique:
 The configuration of the sewing machine should allow stitching points every XXX cm. At the beginning and end of sewing, the reverse function should be used to prevent loosening of the thread base points.
 
 PONER IMAGEN
-The initial support seam should be approximately 1 cm to fix the fabrics as shown in figure XXXXX
+The initial support seam should be approximately 1 cm to fix the fabrics.Once the two fabrics have been adjusted, folds of 2.5 cm wide are made only in the elastic fabric, located at the top to facilitate this task. For best performance, folds should be sewn individually before proceeding to the next fold. This action is carried out first on one side of the actuator and then on the other until completing the length of the rigid base fabric as shows on figures 3 and 4.
 
-Once the two fabrics have been adjusted, folds of 2.5 cm wide are made only in the elastic fabric, located at the top to facilitate this task. For best performance, folds should be sewn individually before proceeding to the next fold. This action is carried out first on one side of the actuator and then on the other until completing the length of the rigid base fabric.
 
 
