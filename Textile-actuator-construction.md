@@ -11,8 +11,13 @@ The materials needed to build this actuator are:
 * Baking thread.
 * Baking needles.
 * Rigid cloth ().
-* Elastic fabric (lycra,).
+* Elastic fabric (lycra).
 * Chalk for fabric.
 
-The external actuator is made up of two pockets, one for flexion and the other for extension in textile material. The construction order detailed below must be followed to optimize the material used.
+The external actuator is made up of two pockets, one for flexion and the other for extension, in textile material. The construction order detailed below must be followed to optimize the material used.
+
+# Flex pocket construction:
+## 1. Cut the fabrics in the necessary dimensions:
+
+For the flex pocket two layers of fabrics of different materials (elastic and rigid) are necessary. Figure 2 shows the template of the dimensions to cut the stiff fabric. If it is not possible to print the template, simply draw a 19 cm x 5.5 cm rectangle with chalk on the fabric.
 
