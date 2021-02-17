@@ -2,4 +2,4 @@ This type of actuator is classified as a textile actuator and depending on the i
 
 The figure below shown the configuration of each internal element layer of the actuator to achieve flexion and extension movements.
 
-https://github.com/PrExHand/ExHand/blob/main/Images/Layer.JPG
+![a](https://github.com/PrExHand/ExHand/blob/main/Images/Layer.JPG)
