@@ -28,4 +28,9 @@ Stretch fabric is 2.5 times longer than stiff fabric and implements the same tem
 ## Sewing with pleat technique:
 The configuration of the sewing machine should allow stitching points every XXX cm. At the beginning and end of sewing, the reverse function should be used to prevent loosening of the thread base points.
 
+PONER IMAGEN
+The initial support seam should be approximately 1 cm to fix the fabrics as shown in figure XXXXX
+
+Once the two fabrics have been adjusted, folds of 2.5 cm wide are made only in the elastic fabric, located at the top to facilitate this task. For best performance, folds should be sewn individually before proceeding to the next fold. This action is carried out first on one side of the actuator and then on the other until completing the length of the rigid base fabric.
+
 
