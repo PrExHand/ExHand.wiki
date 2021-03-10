@@ -54,11 +54,11 @@ Another suggested option is to sew the actuator with a width of 3.5 cm initially
 Two layers of stiff fabric of the same dimensions are required for the extension pocket, however, as this will be assembled to the flex actuator described above, only one layer of stiff fabric is needed. The dimensions of the fabric can be obtained from the template shown in Figure 2.
 
 ##2. Marking the seams:
-From the template in Figure 2, it is suggested to cut out the dotted part from cardboard or paper. With this, the end seams of the actuator should be located and marked with chalk. The procedure is seen in the Figure 6.
+From the template in Figure 2, it is suggested to cut out the dotted part from cardboard or paper as seen in Figure 6. With this, the end seams of the actuator should be located and marked with chalk (Figure 7). 
 <div align="center">
 <img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing4.jpg" width="300" height="450">
 <p>Fig. 6 Fabric marking</p>
 </div>
 
 ## 3. Sewing:
-To sew the stiff fabric on the previously made actuator, it is suggested to align the stiff fabrics at one end ensuring that the elastic part is at the bottom as seen in Figure 7.
+To sew the stiff fabric on the previously made actuator, it is suggested to align the stiff fabrics at one end ensuring that the elastic part is at the bottom as seen in Figure 8.
