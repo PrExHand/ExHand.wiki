@@ -45,7 +45,7 @@ The initial support seam should be approximately 1 cm to fix the fabrics. Once t
 </div>
 Another suggested option is to sew the actuator with a width of 3.5 cm initially, and later, when both ends are secured, re-sew one of the two sides as necessary. This last seam is easier to do because the pleats are already fastened at the ends. Figure 5 shows the fully sewn textile actuator.
 <div align="center">
-<img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing3.jpg" width="300" height="300">
+<img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing3.jpg" width="300" height="400">
 <p>Fig. 5 Textile actuator</p>
 </div>
 
@@ -56,7 +56,7 @@ Two layers of stiff fabric of the same dimensions are required for the extension
 ##2. Marking the seams:
 From the template in Figure 2, it is suggested to cut out the dotted part from cardboard or paper. With this, the end seams of the actuator should be located and marked with chalk. The procedure is seen in the Figure 6.
 <div align="center">
-<img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing4.jpg" width="300" height="300">
+<img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing4.jpg" width="300" height="400">
 <p>Fig. 6 Fabric marking</p>
 </div>
 
