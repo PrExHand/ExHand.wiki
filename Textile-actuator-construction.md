@@ -31,8 +31,10 @@ Stretch fabric is 2.5 times longer than stiff fabric and implements the same tem
 The configuration of the sewing machine should allow stitching points every XXX cm. At the beginning and end of sewing, the reverse function should be used to prevent loosening of the thread base points.
 
 PONER IMAGEN
-The initial support seam should be approximately 1 cm to fix the fabrics.Once the two fabrics have been adjusted, folds of 2.5 cm wide are made only in the elastic fabric, located at the top to facilitate this task. For best performance, folds should be sewn individually before proceeding to the next fold. This action is carried out first on one side of the actuator and then on the other until completing the length of the rigid base fabric as shows on figures 3 and 4.
+The initial support seam should be approximately 1 cm to fix the fabrics. Once the two fabrics have been adjusted, folds of 2.5 cm wide are made only in the elastic fabric, located at the top to facilitate this task. For best performance, folds should be sewn individually before proceeding to the next fold. This action is carried out first on one side of the actuator and then on the other until completing the length of the rigid base fabric as shows on figures 3 and 4. Be sure not to lose the folds during sewing.
 <img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing1.jpg" width="300" height="300">
 _Fig.3 Sewing individual actuator folds_
 <img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing2.jpg" width="300" height="300">
 _Fig.4 Full stitching of pleats to stiff fabric_
+
+Another suggested option is to sew the actuator with a width of 3.5 cm initially, and later, when both ends are secured, re-sew one of the two sides as necessary. This last seam is easier to do because the pleats are already fastened at the ends.
