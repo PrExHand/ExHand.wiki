@@ -66,3 +66,7 @@ From the template in Figure 2, it is suggested to cut out the dotted part from c
 
 ## 3. Sewing:
 To sew the stiff fabric on the previously made actuator, it is suggested to align the stiff fabrics at one end ensuring that the elastic part is at the bottom as seen in Figure 8.
+<div align="center">
+<img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing6.jpg" width="250" height="400">
+<p>Fig. 8 Stiff fabric location for sewing</p>
+</div>
