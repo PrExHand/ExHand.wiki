@@ -57,7 +57,11 @@ Two layers of stiff fabric of the same dimensions are required for the extension
 From the template in Figure 2, it is suggested to cut out the dotted part from cardboard or paper as seen in Figure 6. With this, the end seams of the actuator should be located and marked with chalk (Figure 7). 
 <div align="center">
 <img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing4.jpg" width="300" height="450">
-<p>Fig. 6 Fabric marking</p>
+<p>Fig. 6 Template cutting</p>
+</div>
+<div align="center">
+<img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing5.jpg" width="300" height="450">
+<p>Fig. 7 Fabric marking</p>
 </div>
 
 ## 3. Sewing:
