@@ -3,10 +3,10 @@ The Exofinger actuator is classified as a textile actuator and depending on its 
 Figure 1 shows the configuration of each layer of the actuator to achieve flexion and extension movements.
 <p align="center">
   <img src="https://github.com/PrExHand/ExHand/blob/main/Images/FLayer.JPG" >
+</p>
+<p align="center">
 _Fig.1 Exofinger actuator schematic layer by layer._
 </p>
-
-
 The materials needed to build this actuator are:
 * Sewing machine.
 * Fabric scissors.
