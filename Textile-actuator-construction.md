@@ -5,6 +5,7 @@ Figure 1 shows the configuration of each layer of the actuator to achieve flexio
   <img src="https://github.com/PrExHand/ExHand/blob/main/Images/FLayer.JPG" >
 <p> Fig.1 Exofinger actuator schematic layer by layer</p>
 </div>
+
 The materials needed to build this actuator are:
 * Sewing machine.
 * Fabric scissors.
