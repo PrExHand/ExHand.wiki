@@ -42,4 +42,9 @@ The initial support seam should be approximately 1 cm to fix the fabrics. Once t
 <img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing2.jpg" width="300" height="300">
 <p>Fig.4 Full stitching of pleats to stiff fabric</p>
 </div>
-Another suggested option is to sew the actuator with a width of 3.5 cm initially, and later, when both ends are secured, re-sew one of the two sides as necessary. This last seam is easier to do because the pleats are already fastened at the ends.
+Another suggested option is to sew the actuator with a width of 3.5 cm initially, and later, when both ends are secured, re-sew one of the two sides as necessary. This last seam is easier to do because the pleats are already fastened at the ends. Figure 5 shows the fully sewn textile actuator.
+<div align="center">
+<img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing3.jpg" width="300" height="300">
+<p>Fig.5 Textile actuator</p>
+</div>
+
