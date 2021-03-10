@@ -49,3 +49,9 @@ Another suggested option is to sew the actuator with a width of 3.5 cm initially
 <p>Fig.5 Textile actuator</p>
 </div>
 
+# Extension pocket construction:
+## 1. Cut stiff fabric: 
+Two layers of stiff fabric of the same dimensions are required for the extension pocket, however, as this will be assembled to the flex actuator described above, only one layer of stiff fabric is needed. The dimensions of the fabric can be obtained from the template shown in Figure 2.
+
+##2. Marking the seams:
+From the template in Figure 2, it is suggested to cut out the dotted part from cardboard or paper. With this, the end seams of the actuator should be located and marked with chalk. The procedure is seen in the Figure ().
