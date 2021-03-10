@@ -1,2 +1,1 @@
-![a](https://github.com/PrExHand/ExHand/blob/main/Images/exob.JPG) 
-[here](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/ElgxDor2JGJDtSjxkdQFaUIB4syOMG5ufegW6Zwb0H9c_g?e=SKbToi)
+fghh
