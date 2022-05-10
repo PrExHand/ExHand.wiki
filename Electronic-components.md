@@ -5,6 +5,7 @@ The following components are required to build a PrExHand exoskeleton:
 | Component | Quantity | Link | Image |
 | - | - | - | - |
 | Mini Solenoid Valve | 12 | [Link](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4663/13170960) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/solenoid_valve.webp) |
+| Air Pump | 1 | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/ROB-10398/5684377) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/air_pump.webp) |
 | Power Source                          |1         |          |12V/2A   |
 | Barrel-Power Connector                |1         |          |   -     |
 |DC-DC Adjustable 4-36V to 1.25-36V     |1         |          |12V/5A or 5V/5A|
