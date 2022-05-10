@@ -21,5 +21,7 @@ The following components are required to build a PrExHand exoskeleton:
 |Solenoid valve air 2 position 3 way    | 11       |          | 350mmHg|
 |Raspberry PI 3 model B+                |  1       |          |        |
 |SD Card 64 GB                          |  1       |          |        |
+| Cross pneumatic connector 4mm | 10 | [Link](https://www.amazon.com/Pneumatic-4-Port-Splitter-Connector-Fitting/dp/B07W552RJ7?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/cross_pneumatic_connector_4mm.jpg) |
+
 
 Lets continue [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
