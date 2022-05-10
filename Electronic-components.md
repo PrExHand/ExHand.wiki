@@ -2,8 +2,9 @@ Welcome to the ExHand wiki! The documentation for the PrExHand project.
 
 The following components are required to build a PrExHand exoskeleton:
 
-| Component                             | Quantity | Reference| Capacity|
-| -------------                         | -------- |----------| --------|  
+| Component | Quantity | Link | Image |
+| - | - | - | - |
+| Pneumatic Pistons 60N | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Pneumatic%20Pistons%2060N.jpg) |
 | Power Source                          |1         |          |12V/2A   |
 | Barrel-Power Connector                |1         |          |   -     |
 |DC-DC Adjustable 4-36V to 1.25-36V     |1         |          |12V/5A or 5V/5A|
