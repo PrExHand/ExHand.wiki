@@ -5,7 +5,7 @@ The following components are required to build a PrExHand exoskeleton:
 | Component                             | Quantity | Reference| Capacity|
 | -------------                         | -------- |----------| --------|  
 | Power Source                          |1         |          |12V/2A   |
-| Barrel-PoweR Connector                |1         |          |   -     |
+| Barrel-Power Connector                |1         |          |   -     |
 |DC-DC Adjustable 4-36V to 1.25-36V     |1         |          |12V/5A or 5V/5A|
 | Air Pump                              |1         | ROB-10398|32 PSI   |
 | Toggle Switches                       |2         |          |  -      |
