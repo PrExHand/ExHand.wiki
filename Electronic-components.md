@@ -23,7 +23,7 @@ The following components are required to build a PrExHand exoskeleton:
 | Pneumatic connector 4mm, 5"/32 | 22 | [Link](https://www.amazon.com/NACX-Quick-Fittings/dp/B07SWRST2N?th=1&language=en_US&currency=USD) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Pneumatic_connector_4.jpg) |
 | Y pneumatic connector 4mm, 5"/32 | 15 | [Link](https://www.amazon.com/-/es/dp/B09D8QZN54?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Y_pneumatic_connector%204.png) |
 | Cross pneumatic connector 4mm, 5"/32 | 10 | [Link](https://www.amazon.com/Pneumatic-4-Port-Splitter-Connector-Fitting/dp/B07W552RJ7?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/cross_pneumatic_connector_4mm.jpg) |
-| Pneumatic connection 4mm, 5"/32 to 6mm, 1"/4 | 1 | [Link](https://www.amazon.com/uxcell-Adapter-Pneumatic-Connection-Fittings/dp/B007Q832RM?language=en_US) |  |
+| Pneumatic connection 4mm, 5"/32 to 6mm, 1"/4 | 1 | [Link](https://www.amazon.com/uxcell-Adapter-Pneumatic-Connection-Fittings/dp/B007Q832RM?language=en_US) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/pneumatic_connector_4_6.webp) |
 | Stretch fabric | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Stretch_fabric.jpg) |
 
 Lets continue [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
