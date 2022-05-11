@@ -11,7 +11,7 @@ The following components are required to build a PrExHand exoskeleton:
 | DC-DC adjustable 4-36V to 1.25-36V | 1 | [Link](https://www.digikey.com/en/products/detail/dfrobot/DFR0379/7087190?s=N4IgTCBcDaICIDEBKAGAzAdgJwgLoF8g) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/LM2596%20DC-DC%20Voltage%20Regulator%20Adjustable.jpg) |
 | MOSFET switch module | 4 | [Link](https://www.amazon.com/DAOKI-Channel-MOSFET-Module-Arduino/dp/B07YKFR72R/ref=sr_1_2_sspa?crid=3FPLVVVPCLY8H) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Driver_mosfet.jpg) |
 | Screw connection, 2 pos, 1 row to 2.1mm DC jack | 1 | [Link](https://www.digikey.at/en/products/detail/adafruit-industries-llc/368/5629434) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Screw_connection.webp) |
-| Red black wire electric extend cord, 18 AWG | - | [Link](https://www.digikey.com/en/products/detail/dfrobot/FIT0585/9559254) | ![a]() |
+| Red black wire electric extend cord, 18 AWG | - | [Link](https://www.digikey.com/en/products/detail/dfrobot/FIT0585/9559254) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Red_black_wire.jpg) |
 | Jumper wire F/M | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12794/5993859) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Jumper_F_M.jpg) |
 | Jumper wire M/M | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12795/5993860) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Jumper_M_M.jpg) |
 | Jumper wire F/F | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12796/5993861) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Jumper_F_F.jpg) |
@@ -23,6 +23,7 @@ The following components are required to build a PrExHand exoskeleton:
 | Pneumatic connector 4mm, 5"/32 | 22 | [Link](https://www.amazon.com/NACX-Quick-Fittings/dp/B07SWRST2N?th=1&language=en_US&currency=USD) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Pneumatic_connector_4.jpg) |
 | Y pneumatic connector 4mm, 5"/32 | 15 | [Link](https://www.amazon.com/-/es/dp/B09D8QZN54?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Y_pneumatic_connector%204.png) |
 | Cross pneumatic connector 4mm, 5"/32 | 10 | [Link](https://www.amazon.com/Pneumatic-4-Port-Splitter-Connector-Fitting/dp/B07W552RJ7?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/cross_pneumatic_connector_4mm.jpg) |
+| Pneumatic connection 4mm, 5"/32 to 6mm, 1"/4 | 1 | [Link](https://www.amazon.com/uxcell-Adapter-Pneumatic-Connection-Fittings/dp/B007Q832RM?language=en_US) |  |
 | Stretch fabric | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Stretch_fabric.jpg) |
 
 Lets continue [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
