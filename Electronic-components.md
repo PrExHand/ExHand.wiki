@@ -14,8 +14,8 @@ The following components are required to build a PrExHand exoskeleton:
 | Jumper Wire F/M | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12794/5993859) | - |
 | Jumper Wire M/M | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12795/5993860) | - |
 | Jumper Wire F/F | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12796/5993861) | - |
-| Raspberry Pi 3B+ or Raspberry Pi 4 | 1 | [Raspberry pi 3](https://www.digikey.com/en/products/detail/raspberry-pi/RASPBERRY-PI-3-MODEL-B/8571724) [Raspberry Pi 4](https://www.digikey.com/en/products/detail/raspberry-pi/Raspberry-Pi-4B-2GB/10258782) |  |
-| Raspberry power supply | 1 | [Raspberry pi 3](https://www.digikey.com/en/products/detail/raspberry-pi/T5989DV/6674285) [Raspberry Pi 4](https://www.digikey.com/en/products/detail/raspberry-pi/RPI-USB-C-power-supply-Black-US/10258759)
+| Raspberry Pi 3B+ or Raspberry Pi 4 | 1 | [Raspberry Pi 3](https://www.digikey.com/en/products/detail/raspberry-pi/RASPBERRY-PI-3-MODEL-B/8571724) [Raspberry Pi 4](https://www.digikey.com/en/products/detail/raspberry-pi/Raspberry-Pi-4B-2GB/10258782) |  |
+| Raspberry power supply | 1 | [Raspberry Pi 3](https://www.digikey.com/en/products/detail/raspberry-pi/T5989DV/6674285) [Raspberry Pi 4](https://www.digikey.com/en/products/detail/raspberry-pi/RPI-USB-C-power-supply-Black-US/10258759)
 | SD Card 64 GB | 1 | [Link](https://www.amazon.com/SanDisk-Ultra-microSDHC-Memory-Adapter/dp/B08GYBBBBH?th=1) |
 | Pneumatic Hose 4mm, 5"/32 | - | [Link](https://www.amazon.com/Beduan-Pneumatic-32-8ft-SAEJ844-Transfer/dp/B09MTH32NN/ref=sr_1_2_sspa?crid=39YLB360GVFK8&th=1) | - |
 | Pneumatic Hose 6mm, 1"/4 | - | [Link](https://www.amazon.com/Beduan-Pneumatic-32-8ft-SAEJ844-Transfer/dp/B082WXYQCD/ref=sr_1_2_sspa?crid=39YLB360GVFK8&th=1) | - |
