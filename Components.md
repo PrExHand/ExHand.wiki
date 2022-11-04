@@ -1,5 +1,7 @@
 The following components are required to make an ExHand Exoskeleton:
 
+_Note: The components in the list are recommended, but it is not necessary to use the same ones._
+
 | Component | Quantity | Link | Image |
 | - | - | - | - |
 | Mini solenoid valve | 11 | [Link](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4663/13170960) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/solenoid_valve.webp) |
