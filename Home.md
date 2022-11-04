@@ -1,3 +1,3 @@
-Welcome to the PrExHand Exoskeleton wiki! The documentation for the PrExhand Exoskeleton.
+This is the ExHand Exoskeleton wiki! A step-by-step guide to making an Exhand Exoskeleton.
 
-This wiki is divided into the following sections:
+The guide is divided into the following sections:
