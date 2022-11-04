@@ -1,6 +1,4 @@
-Welcome to the ExHand wiki! The documentation for the PrExHand project.
-
-The following components are required to build a PrExHand exoskeleton:
+The following components are required to make an ExHand Exoskeleton:
 
 | Component | Quantity | Link | Image |
 | - | - | - | - |
@@ -26,4 +24,4 @@ The following components are required to build a PrExHand exoskeleton:
 | Pneumatic connection 4mm, 5"/32 to 6mm, 1"/4 | 1 | [Link](https://www.amazon.com/uxcell-Adapter-Pneumatic-Connection-Fittings/dp/B007Q832RM?language=en_US) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/pneumatic_connector_4_6.webp) |
 | Stretch fabric | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Stretch_fabric.jpg) |
 
-Lets continue [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
+Let's continue [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
