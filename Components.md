@@ -27,4 +27,4 @@ _Note: The components in the list are recommended, but it is not necessary to us
 | Stretch fabric | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Stretch_fabric.jpg) |
 | Glove | - | [Link](https://www.amazon.com/Amazon-Basics-Micro-Foam-Nitrile-Coated/dp/B08DDZ1BDV) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Stretch_fabric.jpg) |
 
-Let's continue [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
+Let's continue with inner ballons manufacture [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
