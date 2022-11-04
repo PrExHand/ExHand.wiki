@@ -25,6 +25,6 @@ _Note: The components in the list are recommended, but it is not necessary to us
 | Cross pneumatic connector 4mm, 5"/32 | 10 | [Link](https://www.amazon.com/Pneumatic-4-Port-Splitter-Connector-Fitting/dp/B07W552RJ7?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/cross_pneumatic_connector_4mm.jpg) |
 | Pneumatic connection 4mm, 5"/32 to 6mm, 1"/4 | 1 | [Link](https://www.amazon.com/uxcell-Adapter-Pneumatic-Connection-Fittings/dp/B007Q832RM?language=en_US) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/pneumatic_connector_4_6.webp) |
 | Stretch fabric | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Stretch_fabric.jpg) |
-| Glove | - | [Link](https://www.amazon.com/Amazon-Basics-Micro-Foam-Nitrile-Coated/dp/B08DDZ1BDV) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Stretch_fabric.jpg) |
+| Glove | - | [Link](https://www.amazon.com/Amazon-Basics-Micro-Foam-Nitrile-Coated/dp/B08DDZ1BDV) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/glove.jpg) |
 
 Let's continue with inner ballons manufacture [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building)
