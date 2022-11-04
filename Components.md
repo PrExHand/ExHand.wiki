@@ -27,7 +27,8 @@ _Note: The components in the list are recommended, but it is not necessary to us
 | Stretch fabric | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ?th=1) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Stretch_fabric.jpg) |
 | Rigid fabric | - | [Link](https://www.amazon.com/MasterFAB-Cotton-Poplin-Crafting-Solid-1-1y1pcs/dp/B08L2YNPJK/) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/rigid_fabric.jpg) |
 | Glove | - | [Link](https://www.amazon.com/Amazon-Basics-Micro-Foam-Nitrile-Coated/dp/B08DDZ1BDV) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/glove.jpg) |
-| Velcro| - | [Link](https://www.amazon.com/Mini-Skater-Non-Adhesive-Fastener-Clothes/dp/B07JVGPLHK/) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/velcro.jpg) |
+| Velcro | - | [Link](https://www.amazon.com/Mini-Skater-Non-Adhesive-Fastener-Clothes/dp/B07JVGPLHK/) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/velcro.jpg) |
+| Bagging Film 1678 | - | [Link](https://www.fibreglast.com/product/stretchlon-200-bagging-film-1678/Vacuum_Bagging_Films_Peel_Ply_Tapes) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/plastic.jpg) |
 
 
 Let's continue with actuators manufacture [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building).
