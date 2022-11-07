@@ -16,7 +16,7 @@ Next, you will find the step-by-step manufacturing process of the inner balloons
   <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/template.svg">
 </div>
 
-3. Take one of the TPE pieces and wrap it around the previously cut piece. Then, with a plastic sealer, seal the exposed side as shown in the following Figure. In the same way, seal both angles at the tip of the cardboard piece.  
+3. Take one of the TPE pieces and wrap it around the previously cut piece. Then, with a impulse sealer, seal the exposed side as shown in the following Figure. In the same way, seal both angles at the tip of the cardboard piece.  
 
 <div align="center">
   <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/1.png">
