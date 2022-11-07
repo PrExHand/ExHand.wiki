@@ -4,6 +4,6 @@ The guide is divided into the following sections:
 
 1. [Components](https://github.com/PrExHand/ExHand/wiki/Components)
 2. [Textile Actuators Manufacture](https://github.com/PrExHand/ExHand/wiki/Textile-Actuators-Manufacture)
-3. [Inner Ballons Manufacture](https://www.digikey.com/en/products/detail/sparkfun-electronics/ROB-10398/5684377)
+3. [Inner Ballons Manufacture](https://github.com/PrExHand/ExHand/wiki/Inner-Balloons-Manufacture)
 4. [ExHand Manufacture](https://github.com/PrExHand/ExHand/wiki/Balloons-construction)
 5. [Electronic Building](https://www.digikey.com/en/products/detail/sparkfun-electronics/ROB-10398/5684377)
