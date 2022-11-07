@@ -1,6 +1,4 @@
-The following components are required to make an ExHand Exoskeleton:
-
-_Note: The components in the list are recommended, but it is not necessary to use the same ones._
+The following components are required to manufacture the inner balloons:
 
 |Required components |
 | - |
