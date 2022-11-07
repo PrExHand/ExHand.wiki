@@ -1,8 +1,8 @@
 The following components are required to manufacture the inner balloons:
 
-|Required components |
+|Required Components |
 | - |
 | Thermoplastic Elastomer (TPE) |
 | Plastic Glue |
-| Pneumatic hose 4mm, 5"/32 |
+| Pneumatic Hose 4mm, 5"/32 |
 
