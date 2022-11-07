@@ -13,7 +13,7 @@ Next, you will find the step-by-step manufacturing process of the inner balloons
 2. On a piece of cardboard or thick material, draw a pattern like the shape shown below and cut it out. 
 
 <div align="center">
-  <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/template.svg">
+  <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/template.svg" width="50%" height="50%">
 </div>
 
 3. Take one of the TPE pieces and wrap it around the previously cut piece. Then, with a impulse sealer, seal the exposed side as shown in the following Figure. In the same way, seal both angles at the tip of the cardboard piece.  
