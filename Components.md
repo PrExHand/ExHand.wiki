@@ -28,7 +28,7 @@ _Note: The components in the list are recommended, but it is not necessary to us
 | Rigid fabric | - | [Link](https://www.amazon.com/MasterFAB-Cotton-Poplin-Crafting-Solid-1-1y1pcs/dp/B08L2YNPJK/) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/rigid_fabric.jpg) |
 | Glove | - | [Link](https://www.amazon.com/Amazon-Basics-Micro-Foam-Nitrile-Coated/dp/B08DDZ1BDV) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/glove.jpg) |
 | Velcro | - | [Link](https://www.amazon.com/Mini-Skater-Non-Adhesive-Fastener-Clothes/dp/B07JVGPLHK/) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/velcro.jpg) |
-| Bagging Film 1678 | - | [Link](https://www.fibreglast.com/product/stretchlon-200-bagging-film-1678/Vacuum_Bagging_Films_Peel_Ply_Tapes) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/plastic.jpg) |
+| Bagging Film 1678 - Thermoplastic Elastomer (TPE) | - | [Link](https://www.fibreglast.com/product/stretchlon-200-bagging-film-1678/Vacuum_Bagging_Films_Peel_Ply_Tapes) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/plastic.jpg) |
 | Plastic Glue | - | [Link](https://www.amazon.com/Loctite-Bonder-442-49550-Instant-Adhesive/dp/B00065UAH2/) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/glue.jpg) |
 
 
