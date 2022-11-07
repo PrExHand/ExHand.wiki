@@ -16,6 +16,12 @@ The process for the manufacture of the actuators is as follows:
 
 1. To carry out the manufacture of the textile actuator, first cut out two pieces of stiff fabric using the following template. 
 
+For the flex pocket two layers of fabrics of different materials (elastic and rigid) are necessary. Figure 2 shows the template of the dimensions to cut the stiff fabric. If it is not possible to print the template, simply draw a 19 cm x 5.5 cm rectangle with chalk on the fabric.
+<div align="center">
+ <img src= "https://github.com/PrExHand/ExHand/blob/main/Images/Fdimension.JPG">
+<p> Fig. 2 Stiff fabric cutting template</p>
+</div>
+
 # Flex pocket construction:
 ## 1. Cut the fabrics in the necessary dimensions:
 
