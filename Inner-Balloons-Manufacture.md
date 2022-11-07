@@ -26,21 +26,12 @@ Next, you will find the step-by-step manufacturing process of the inner balloons
 5. Apply the plastic glue until it is sealed. To prevent leakage, layers of TPE plastic can be added around the hose.
 6. Finally, invert the balloon and seal the top as shown in the following Figure. 
 
-<!DOCTYPE html>
-<html>
-<head>
-<style>
-  width: 20%;
-  height: 20%;
-</style>
-</head>
- <body>
-  <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/2.png">
- </body>
-</html>
+<div align="center">
+  <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/2.png" width="10%" height="10%">
+</div>
 
 The Figure shows the final appearance of the inner balloon.
 
 <div align="center">
-  <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/3.png" width="300" height="300">
+  <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/3.png" width="10%" height="10%">
 </div>
