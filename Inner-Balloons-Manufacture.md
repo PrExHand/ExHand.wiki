@@ -14,3 +14,7 @@ Next, you will find the step-by-step manufacturing process of the inner balloons
 3. Take one of the TPE pieces and wrap it around the previously cut piece. Then, with a plastic sealer, seal the exposed side as shown in the following Figure. In the same way, seal both angles at the tip of the cardboard piece.  
 4. Insert a piece of 4mm, 5"/32 of 5 cmpneumatic hose into the small aperture of the TPE so that 2 cm of the hose sticks out. For the next step, the use of gloves or hand protection for glue application is recommended.
 5. Apply the plastic glue until it is sealed. To prevent leakage, layers of TPE plastic can be added around the hose.
+6. Finally, invert the balloon and seal the top as shown in the following Figure. 
+
+
+The Figure shows the final appearance of the inner balloon.
