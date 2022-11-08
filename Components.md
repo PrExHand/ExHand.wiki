@@ -6,7 +6,7 @@ _Note: The components in the list are recommended, but it is not necessary to us
 | - | - | - | - |
 | Mini solenoid valve | 11 | [Link](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4663/13170960) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/solenoid_valve.webp) |
 | Air pump | 1 | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/ROB-10398/5684377) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/air_pump.webp) |
-| Pressure sensor | 10 | [Link](https://www.digikey.com.br/en/products/detail/honeywell-sensing-and-productivity-solutions/ASDXAVX100PGAA5/2178295) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Pressure_sensor.webp) |
+| Pressure sensor | 10 | [Link](https://www.digikey.com.br/en/products/detail/nxp-usa-inc/MPX4250DP/684665) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/mpx4250dp.webp) |
 | ADC 16 bits | 3 | [Link](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1085/5761229) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/ADC.webp) |
 | DC-DC adjustable 4-36V to 1.25-36V | 1 | [Link](https://www.digikey.com/en/products/detail/dfrobot/DFR0379/7087190?s=N4IgTCBcDaICIDEBKAGAzAdgJwgLoF8g) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/LM2596%20DC-DC%20Voltage%20Regulator%20Adjustable.jpg) |
 | MOSFET switch module | 4 | [Link](https://www.amazon.com/DAOKI-Channel-MOSFET-Module-Arduino/dp/B07YKFR72R/ref=sr_1_2_sspa?crid=3FPLVVVPCLY8H) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/Driver_mosfet.jpg) |
