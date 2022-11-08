@@ -20,23 +20,11 @@ The process for the manufacture of the actuators is as follows:
  <img src= "https://github.com/PrExHand/ExHand/blob/main/Images/Fdimension.JPG">
 </div>
 
-2. For the stretch fabric, cut using the following dimensions.
+2. For the stretch fabric, cut using the following measures:
 
 <div align="center">
  <img src= "https://github.com/PrExHand/ExHand/blob/main/Images/Fdimension2.jpg">
 </div>
-
-# Flex pocket construction:
-## 1. Cut the fabrics in the necessary dimensions:
-
-For the flex pocket two layers of fabrics of different materials (elastic and rigid) are necessary. Figure 2 shows the template of the dimensions to cut the stiff fabric. If it is not possible to print the template, simply draw a 19 cm x 5.5 cm rectangle with chalk on the fabric.
-<div align="center">
- <img src= "https://github.com/PrExHand/ExHand/blob/main/Images/Fdimension.JPG">
-<p> Fig. 2 Stiff fabric cutting template</p>
-</div>
-
-
-Stretch fabric is 2.5 times longer than stiff fabric and implements the same template but with dimensions of 47.5 cm x 7 cm.
 
 ## 2. Sewing with pleat technique:
 The configuration of the sewing machine should allow stitching points every XXX cm. At the beginning and end of sewing, the reverse function should be used to prevent loosening of the thread base points.
