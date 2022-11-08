@@ -35,3 +35,5 @@ The following Figure shows the final appearance of the inner balloon.
 <div align="center">
   <img src="https://github.com/PrExHand/ExHand/blob/main/Ballons_Images/_3.png" width="50%" height="50%">
 </div>
+
+Now proceed to the [manufacture of the ExHand Exoskeleton](https://github.com/PrExHand/ExHand/wiki/ExHand-Exoskeleton-Manufacture).
