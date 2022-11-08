@@ -44,4 +44,4 @@ The following image shows the completion of joining the elastic fabric to the ri
 <img src="https://github.com/PrExHand/ExHand/blob/main/Images/sewing6.jpg" width="40%" height="40%">
 </div>
 
-5. Finally, a second seam is recommended to reinforce the actuator and cut off the excess fabric.
+5. Finally, a second seam is recommended to reinforce the actuator and cut off the excess fabric. Repeat this process 4 times to manufacture an exoskeleton or 9 times if you want to make an exoskeleton for each hand.
