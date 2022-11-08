@@ -45,3 +45,5 @@ The following image shows the completion of joining the elastic fabric to the ri
 </div>
 
 5. Finally, a second seam is recommended to reinforce the actuator and cut off the excess fabric. Repeat this process 4 times to manufacture an exoskeleton or 9 times if you want to make an exoskeleton for each hand.
+
+Let's continue with the manufacture of the [inner balloons](https://github.com/PrExHand/ExHand/wiki/Inner-Balloons-Manufacture).
