@@ -32,4 +32,4 @@ _Note: The components in the list are recommended, but it is not necessary to us
 | Plastic Glue | - | [Link](https://www.amazon.com/Loctite-Bonder-442-49550-Instant-Adhesive/dp/B00065UAH2/) | ![a](https://github.com/PrExHand/ExHand/blob/main/Components/glue.jpg) |
 
 
-Let's continue with actuators manufacture [here](https://github.com/PrExHand/ExHand/wiki/Textil-actuator-building).
+Let's continue with actuators manufacture [here](https://github.com/PrExHand/ExHand/wiki/Textile-Actuators-Manufacture).
