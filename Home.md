@@ -1,4 +1,4 @@
-This is the ExHand Exoskeleton wiki! A step-by-step guide to manufacture an Exhand Exoskeleton.
+This is the ExHand Exoskeleton wiki! A step-by-step guide to manufacturing an Exhand Exoskeleton.
 
 The guide is divided into the following sections:
 
