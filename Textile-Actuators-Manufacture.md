@@ -21,7 +21,12 @@ The process for the manufacture of the actuators is as follows:
 <p> Fig. 2 Stiff fabric cutting template</p>
 </div>
 
-2. 
+2. For the stretch fabric, cut using the following dimensions.
+
+<div align="center">
+ <img src= "https://github.com/PrExHand/ExHand/blob/main/Images/Fdimension2.jpg">
+<p> Fig. 2 Stiff fabric cutting template</p>
+</div>
 
 # Flex pocket construction:
 ## 1. Cut the fabrics in the necessary dimensions:
