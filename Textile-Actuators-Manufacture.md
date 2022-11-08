@@ -14,18 +14,16 @@ The materials needed to build this actuator are:
 
 The process for the manufacture of the actuators is as follows:
 
-1. To carry out the manufacture of the textile actuator, first cut out two pieces of stiff fabric using the following measures: 
+1. To carry out the manufacture of the textile actuator, first cut out two pieces of rigid fabric using the following measures: 
 
 <div align="center">
  <img src= "https://github.com/PrExHand/ExHand/blob/main/Images/Fdimension.JPG">
-<p> Fig. 2 Stiff fabric cutting template</p>
 </div>
 
 2. For the stretch fabric, cut using the following dimensions.
 
 <div align="center">
  <img src= "https://github.com/PrExHand/ExHand/blob/main/Images/Fdimension2.jpg">
-<p> Fig. 2 Stiff fabric cutting template</p>
 </div>
 
 # Flex pocket construction:
