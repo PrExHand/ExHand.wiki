@@ -9,3 +9,5 @@ The following components are required to assemble the ExHand Exoskeleton pneumat
 | Pneumatic Hose 6mm, 1"/4 |
 | T Pneumatic Connector 4mm, 5"/32 |
 | Pneumatic Connection 4mm, 5"/32 to 6mm, 1"/4 |
+
+https://github.com/PrExHand/ExHand/blob/main/ExHand_images/pneumatic.svg
