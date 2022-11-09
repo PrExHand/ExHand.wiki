@@ -1,0 +1,1 @@
+The following components are required to assemble the ExHand Exoskeleton pneumatic system:
