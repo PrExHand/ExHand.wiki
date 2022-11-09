@@ -3,6 +3,7 @@ For the manufacture of the ExHand Exoskeleton, the following components are requ
 | - |
 | Textile Actuators (manufactured in previous steps) |
 | Balloons (manufactured in previous steps) |
+| Pneumatic Connector 4mm, 5"/32 |
 | Glove |
 | Velcro |
 
