@@ -6,4 +6,4 @@ The guide is divided into the following sections:
 2. [Textile Actuators Manufacture](https://github.com/PrExHand/ExHand/wiki/Textile-Actuators-Manufacture)
 3. [Inner Ballons Manufacture](https://github.com/PrExHand/ExHand/wiki/Inner-Balloons-Manufacture)
 4. [ExHand Manufacture](https://github.com/PrExHand/ExHand/wiki/ExHand-Exoskeleton-Manufacture)
-5. [Pneumatic System Assembly](https://github.com/PrExHand/ExHand/wiki/Pneumatic-System-Construction)
+5. [Pneumatic System Assembly](https://github.com/PrExHand/ExHand/wiki/Pneumatic-System-Assembly)
